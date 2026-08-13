@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store — SCVK Showroom</title>
+  <meta name="description" content="Browse anklets, rings, bangles and earrings at the SCVK Showroom store.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23b9934f'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23faf6ef' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ===================== Navbar ===================== -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="SCVK Showroom home">
+        <span class="brand-mark"></span>SCVK
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="store.html" aria-current="page">Store</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a class="avatar-link" href="#" aria-label="Account or login" title="Account / Login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"></path>
+          </svg>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container store-layout">
+
+      <!-- ===================== Sidebar (desktop) ===================== -->
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <ul class="category-list">
+          <li><button class="active" data-category="all">All <span class="count">(8)</span></button></li>
+          <li><button data-category="anklets">Anklets <span class="count">(2)</span></button></li>
+          <li><button data-category="rings">Rings <span class="count">(2)</span></button></li>
+          <li><button data-category="bangles">Bangles <span class="count">(2)</span></button></li>
+          <li><button data-category="earrings">Earrings <span class="count">(2)</span></button></li>
+        </ul>
+      </aside>
+
+      <!-- ===================== Main grid ===================== -->
+      <section aria-label="Product catalogue">
+        <div class="store-topbar">
+          <div>
+            <h2>The Store</h2>
+            <p><span class="result-count">8 pieces</span> · curated in-house</p>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="search" placeholder="Search products…" aria-label="Search products">
+          </div>
+        </div>
+
+        <button class="filter-toggle" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"></path>
+          </svg>
+          Filters
+        </button>
+
+        <div class="product-grid" aria-live="polite"><!-- rendered by JS --></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================== Mobile filter drawer ===================== -->
+  <div class="drawer-backdrop"></div>
+  <div class="store-drawer" role="dialog" aria-label="Filter categories">
+    <button class="drawer-close" aria-label="Close filters">&#10005;</button>
+    <h3>Categories</h3>
+    <ul class="category-list">
+      <li><button class="active" data-category="all">All <span class="count">(8)</span></button></li>
+      <li><button data-category="anklets">Anklets <span class="count">(2)</span></button></li>
+      <li><button data-category="rings">Rings <span class="count">(2)</span></button></li>
+      <li><button data-category="bangles">Bangles <span class="count">(2)</span></button></li>
+      <li><button data-category="earrings">Earrings <span class="count">(2)</span></button></li>
+    </ul>
+  </div>
+
+  <!-- ===================== Product detail modal ===================== -->
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div class="modal-panel"><!-- filled by JS --></div>
+  </div>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-block footer-location">
+          <h4>Visit Us</h4>
+          <a href="https://www.google.com/maps/search/?api=1&query=14+Rosewood+Lane%2C+Bandra+West%2C+Mumbai+400050%2C+India" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Location · Map
+          </a>
+        </div>
+
+        <div class="footer-block footer-contact">
+          <h4>Contact Us</h4>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-10 6L2 7"></path>
+            </svg>
+            <a href="mailto:hello@scvk.in">hello@scvk.in</a>
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            14 Rosewood Lane, Bandra West, Mumbai 400050, India
+          </p>
+        </div>
+
+        <div class="footer-block">
+          <h4>Follow Us</h4>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M17.5 6.5h.01"></path>
+              </svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span class="js-year">2026</span> SCVK Showroom. All rights reserved.</span>
+        <span>Fine gold jewellery, crafted with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

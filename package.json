@@ -1,0 +1,10 @@
+{
+  "name": "scvk-showroom",
+  "version": "1.0.0",
+  "description": "SCVK Showroom — a static multi-page jewellery website",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "start": "python3 -m http.server 8080"
+  }
+}
